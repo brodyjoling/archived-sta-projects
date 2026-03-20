@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" styleClass="main-panel" stylesheets="@../../../test.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.wellcomeupwithsomething.fortniteshoptracker.Controllers.MenuController">
+   <children>
+      <GridPane alignment="CENTER" styleClass="main-panel" stylesheets="@../../../menutest.css">
+        <columnConstraints>
+            <ColumnConstraints maxWidth="1.7976931348623157E308" minWidth="10.0" prefWidth="215.0" />
+          <ColumnConstraints maxWidth="1.7976931348623157E308" minWidth="162.0" prefWidth="175.0" />
+          <ColumnConstraints maxWidth="1.7976931348623157E308" minWidth="-Infinity" prefWidth="210.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+      </GridPane>
+      <GridPane>
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <VBox fx:id="menuVBox" alignment="CENTER" prefHeight="400.0" prefWidth="287.0" scaleY="0.95" stylesheets="@../../../menutest.css" GridPane.columnIndex="2">
+               <children>
+                  <ImageView fx:id="trackerButton" fitHeight="150.0" fitWidth="200.0" onMouseClicked="#gotoTracker" pickOnBounds="true" preserveRatio="true" scaleX="0.7" scaleY="0.7" styleClass="menu-buttons">
+                     <image>
+                        <Image url="@../../../images/fortniteButton.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fx:id="quoteButton" fitHeight="150.0" fitWidth="200.0" onMouseClicked="#gotoQOTD" pickOnBounds="true" preserveRatio="true" scaleX="0.7" scaleY="0.7" styleClass="menu-buttons">
+                     <image>
+                        <Image url="@../../../images/fortniteButton1.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fx:id="riskyButton" fitHeight="150.0" fitWidth="200.0" onMouseClicked="#gotoRisky" pickOnBounds="true" preserveRatio="true" scaleX="0.7" scaleY="0.7" styleClass="menu-buttons">
+                     <image>
+                        <Image url="@../../../images/fortniteButton3.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fx:id="chanceButton" fitHeight="105.0" fitWidth="200.0" onMouseClicked="#gotoChance" pickOnBounds="true" preserveRatio="true" scaleX="0.7" scaleY="0.7" styleClass="menu-buttons">
+                     <image>
+                        <Image url="@../../../images/fortniteButton4.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </VBox>
+         </children>
+      </GridPane>
+   </children>
+</StackPane>

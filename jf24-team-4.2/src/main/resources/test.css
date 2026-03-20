@@ -1,0 +1,40 @@
+@font-face {
+    src: url("fonts/Fortnite.ttf");
+}
+
+.main-panel {
+    -fx-background-image: url('images/mainBackground.png');
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
+.menu-button{
+    -fx-font-family: "Fortnite";
+    -fx-background-color: #075cf0;
+}
+
+.menu-button:hover {
+    -fx-background-color: #64048a
+}
+
+.risky-reels{
+    -fx-font-family: "Fortnite";
+    -fx-font-size: 40pt;
+}
+
+.risky-reels-sub{
+    -fx-font-family: "Fortnite";
+    -fx-font-size: 15pt;
+}
+
+.tracker-buttons{
+    -fx-font-family: "Fortnite";
+    -fx-font-size: 20pt;
+    -fx-background-color: #075cf0;
+}
+
+.tracker-buttons:hover {
+    -fx-background-color: #64048a;
+    -fx-font-size: 20pt;
+}

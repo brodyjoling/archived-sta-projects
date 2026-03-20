@@ -1,0 +1,62 @@
+@font-face {
+    src: url("fonts/Fortnite.ttf");
+}
+
+.main-panel {
+    -fx-background-image: url('images/fstlogo.png');
+    -fx-background-size: contain;
+    -fx-background-position: left center;
+    -fx-background-repeat: no-repeat;
+}
+
+.menu-button1 {
+    -fx-font-family: "Fortnite";
+    -fx-background-color: #075cf0;
+    /*-fx-scale-y: 1;*/
+    /*-fx-scale-x: 1;*/
+}
+
+.menu-button1:hover {
+    -fx-scale-y: 1.25;
+    -fx-scale-x: 1.25;
+}
+
+.menu-buttons {
+    -fx-font-family: "Fortnite";
+    -fx-background-color: #075cf0;
+}
+
+.menu-buttons:hover {
+    -fx-scale-y: .75;
+    -fx-scale-x: .75;
+}
+
+.back-button {
+    -fx-font-family: "Fortnite";
+    -fx-background-color: #075cf0;
+}
+
+.back-button:hover {
+    -fx-scale-y: 0.65;
+    -fx-scale-x: 0.65;
+}
+
+.addbushes-button {
+
+}
+
+.bush-button:hover {
+    -fx-scale-y: 1.05;
+    -fx-scale-x: 1.05;
+}
+
+/*.menu-button2{*/
+/*    -fx-font-family: "Fortnite";*/
+/*    -fx-background-color: #075cf0;*/
+/*}*/
+
+/*.menu-button2:hover {*/
+/*    -fx-font-size: 13;*/
+/*    -fx-scale-y: 1.25;*/
+/*    -fx-scale-x: 1.25;*/
+/*}*/

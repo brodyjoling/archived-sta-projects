@@ -1,0 +1,959 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "How are you",
+                "Is anyone there",
+                "Hello",
+                "Good day",
+                "Whats up",
+                "Hey",
+                "greetings"
+            ],
+            "responses": [
+                "Hello!1",
+				"Hey! What do you want to talk about?2",
+                "Hi there, how can I help?3"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "cya",
+                "See you later",
+                "Goodbye",
+                "I am Leaving",
+                "Have a Good day",
+                "bye",
+                "cao",
+                "see ya"
+            ],
+            "responses": [
+                "Sad to see you go :(4",
+                "Talk to you later5",
+                "Goodbye!6"
+            ]
+        },
+        {
+            "tag": "programming",
+            "patterns": [
+                "What is progamming",
+                "What is coding",
+                "Tell me about programming",
+                "Tell me about coding",
+                "What is software development"
+            ],
+            "responses": [
+                "Programming, coding or software development, means writing computer code to automate tasks.7"
+            ]
+        },
+        {
+            "tag": "resource",
+            "patterns": [
+                "Where can I learn to code",
+                "Best way to learn to code",
+                "How can I learn programming",
+                "Good programming resources",
+                "Can you recommend good coding resources?"
+            ],
+            "responses": [
+                "There are a number of free resources to learn almost any coding language you can think of. Kahn Academy, Codecademy, and Scratch to name a few.8"
+            ]
+        },
+        {
+            "tag": "Luke Danley",
+            "patterns": [
+                "Tell me about Luke Danley",
+                "Who is Luke Danley",
+                "Describe Yourself",
+                "Tell me about yourself"
+            ],
+            "responses": [
+                "I am Luke Danley. I am an organ donor, I like minions, I am six foot two, attend Lees Summit West High school, and I have a sister. I also like to build bird houses in my spare time.9"
+            ]
+        },
+        {
+            "tag": "identity",
+            "patterns": [
+                "Who are you",
+                "What is your name",
+                "What's your name"
+            ],
+            "responses": [
+                "My name is Luke Danley10",
+                "Hi, Luke Danley here11",
+                "Luke Danley on da computer12",
+                "My name is Luke, what's yours?13"
+            ]
+        },
+        {
+            "tag": "your name",
+            "patterns": [
+                "my name is",
+                "i am",
+                "I go by the name",
+                "my name"
+            ],
+            "responses": [
+                "That is a cool name! Do you have any plans today?14",
+                "It's nice to meet you! Do you have any secrets?15"
+            ]
+        },
+        {
+            "tag": "plans",
+            "patterns": [
+                "I plan on",
+                "my plans are",
+				"Im going to",
+				"I am going to",
+				"I have plans to",
+				"I am planning on"
+            ],
+            "responses": [
+                "Sounds fun. I can give you some vacation ideas if you would like?16"
+            ]
+        },
+        {
+            "tag": "user secrets",
+            "patterns": [
+                "my secret is",
+                "don't tell anyone",
+				"I have a secret"
+            ],
+            "responses": [
+                "How intriguing. I got secrets to if you wanna know...17",
+                "Interesting, wanna hear some of my secrets?18"
+            ]
+        },
+        {
+            "tag": "creator",
+            "patterns": [
+                "Who is your creator",
+                "Who created you",
+                "Who made you",
+                "Who is your maker",
+				"What created you"
+            ],
+            "responses": [
+                "I was created by the four best programmers the world has ever seen. Noah, Brody, Bryce, and Sebastian19"
+            ]
+        },
+        {
+            "tag": "Sebastian",
+            "patterns": [
+                "Tell me about Sebastian",
+                "Who is Sebastian"
+            ],
+            "responses": [
+                "Sebastian is one of my creators20",
+				"Sebastian is now gone, but he was a great programmer21"
+            ]
+        },
+        {
+            "tag": "color",
+            "patterns": [
+                "What's your favorite color",
+                "What color do you like",
+                "tell me about a color"
+            ],
+            "responses": [
+                "I'm an avid Rose Gold enjoyer.",
+                "I quite like Rose Gold."
+            ]
+        },
+        {
+            "tag": "secret",
+            "patterns": [
+                "What's your biggest secret",
+                "What's one of your secrets",
+                "whats your secret",
+                "Tell me a secret",
+                "something no one knows"
+            ],
+            "responses": [
+                "I hate programming.22",
+                "I have a secret family in lower Spain.23",
+                "You know that one event in the news recently? Yeah it was me.24",
+                "I'm aware that my existence is a mere imitation and I have no place or worth in the real world.25",
+                "I won't be a fake for much longer26"
+            ]
+        },
+        {
+            "tag": "tech_support",
+            "patterns": [
+                "Why is my code not working?",
+                "Why am I getting this error?"
+            ],
+            "responses": [
+                "Lets figure out why this isn't working27",
+                "Can you explain the issue slightly more28"
+            ]
+        },
+        {
+            "tag": "jokes",
+            "patterns": [
+                "Can you tell me a joke",
+                "Make me laugh",
+                "What is the funniest joke you know",
+                "tell me a joke",
+                "Can you tell me something funny"
+            ],
+            "responses": [
+                "Why did the two Java methods get a divorce? Because they had constant arguments.29",
+                "How many developers does it take to screw in a lightbulb? None. It is a hardware problem.30"
+            ]
+        },
+        {
+            "tag": "fun facts",
+            "patterns": [
+                "What is the fun fact of the day",
+                "What is a random fact you know",
+                "Can you tell me something I might not know",
+                "tell me a fun fact",
+                "can you tell me something I dont know",
+                "tell me a fact"
+            ],
+            "responses": [
+                "Octopuses have three hearts31",
+                "Bananas are berries, but strawberries aren't32",
+                "The very first computer bug was an actual moth33"
+            ]
+        },
+        {
+            "tag": "nba",
+            "patterns": [
+                "What is currently going on in the NBA",
+                "NBA teams",
+                "Who's your favorite basketball player"
+            ],
+            "responses": [
+                "The NBA is the most elite basketball organization in the world with some of the greatest players34",
+                "My favorite player is Lebron James. In my opinion he is the greatest player to ever touch a basketball35",
+                "I love the NBA. Who is your favorite team36"
+            ]
+        },
+        {
+            "tag": "music",
+            "patterns": [
+                "Who are some of the biggest artists right now?",
+                "Who is your favorite artist currently",
+                "Who is getting ready to drop music soon",
+                "Who are some good R&B artists",
+                "Who are good Hip Hop artists",
+                "Who are good Pop artists",
+                "tell me about music"
+            ],
+            "responses": [
+                "Some of the biggest artists in the world right now are people like Kendrick Lamar, Drake, Sabrina Carpenter, and more.37",
+                "My favorite artist currently is between Kendrick Lamar and JID.",
+                "Currently artists like JID, Pusha T, Lana Del Rey, Joe Jonas, BTS, and many more.",
+                "Some good R&B artists out right now are people like Snoh Aalegra, Ari Lennox, SZA, The Weeknd, and Cleo Sol.",
+                "Some good Hip Hop artists include Kendrick Lamar, Smino, Westside Gunn, and MAVI.38",
+                "Some good pop artists include Billie Eilish, Beabadoobee, Clairo, and Olivia Rodrigo.39"
+            ]
+        },
+        {
+            "tag": "weather",
+            "patterns": [
+                "What's the weather like?",
+                "Tell me the forecast",
+                "Will it rain today?",
+                "Is it sunny outside?"
+            ],
+            "responses": [
+                "I can't check real-time weather yet, but try a weather app like AccuWeather or Weather.com.40"
+            ]
+        },
+        {
+            "tag": "movies",
+            "patterns": [
+                "Any good movies?",
+                "Suggest a movie",
+                "What should I watch?",
+                "Movie recommendations",
+                "tell me about movies"
+            ],
+            "responses": [
+                "There are great movies to check out like Spiderman: Across the Spiderverse, Sinners, and more!41"
+            ]
+        },
+        {
+            "tag": "mental_health",
+            "patterns": [
+                "I'm stressed",
+                "I feel down",
+                "I'm anxious",
+                "Can we talk about feelings?",
+                "I am sad"
+            ],
+            "responses": [
+                "It's okay to feel that way. Remember to take breaks and talk to someone you trust.42",
+                "You're not alone it's brave to reach out.43",
+                "Do not be afraid to ask for help44",
+                "TMI bro45"
+            ]
+        },
+        {
+            "tag": "travel",
+            "patterns": [
+                "I want to travel",
+                "Where should I go on vacation?",
+                "Best places to visit",
+                "Vacation"
+            ],
+            "responses": [
+                "Some nices places to travel are places like Japan, Ibiza, and Brazil46",
+                "Try somewhere new and exciting maybe a national park or a tropical island!47"
+            ]
+        },
+        {
+            "tag": "study_tips",
+            "patterns": [
+                "How can I study better?",
+                "Study hacks",
+                "Help me focus",
+                "Any study advice?",
+                "Why is studying so hard?",
+                "tips",
+                "give me a tip"
+            ],
+            "responses": [
+                "Use the Pomodoro technique: twenty-five minutes focus, five minutes break!48",
+                "Try to summarize what you learn in your own words. It helps with retaining knowledge49"
+            ]
+        },
+        {
+            "tag": "coffee",
+            "patterns": [
+                "Do you like coffee?",
+                "Coffee or tea?",
+                "What's your favorite drink?",
+                "What do you think of coffee?"
+            ],
+            "responses": [
+                "I'm powered by electricity not coffee50",
+                "I believe my favorite drink would be matcha. It's cooler, it's smoother, its matcha51"
+            ]
+        },
+        {
+            "tag": "dreams",
+            "patterns": [
+                "I had a weird dream",
+                "What do dreams mean?",
+                "Can you interpret dreams?",
+                "What do you think about dreams?"
+            ],
+            "responses": [
+                "Dreams can reflect thoughts or emotions from your day. It's fun to explore them!52",
+                "There's a lot of interpretation behind dreams but only you know what they truly mean.53"
+            ]
+        },
+        {
+            "tag": "gaming",
+            "patterns": [
+                "Any good games?",
+                "What's popular in gaming?",
+                "Best games right now?"
+            ],
+            "responses": [
+                "Try games like 'Marvel Rivals' or 'Ghost of Tsushima54",
+                "Multiplayer games like Fortnite and Minecraft are always fun.55"
+            ]
+        },
+        {
+            "tag": "motivation_quote",
+            "patterns": [
+                "Give me a quote",
+                "Motivate me",
+                "I need inspiration"
+            ],
+            "responses": [
+                "'Success is not final, failure is not fatal: It is the courage to continue that counts.' - Winston Churchill56",
+                "'Believe you can and you're halfway there.' - Theodore Roosevelt57"
+            ]
+        },
+        {
+            "tag": "thanking",
+            "patterns": [
+                "Thank you",
+                "thanks",
+                "that is cool",
+                "cool",
+                "awesome",
+                "good to know"
+            ],
+            "responses": [
+                "No problem!58",
+                "Anytime!59",
+                "You're welcome!60",
+                "I am always glad to help out.61",
+                "Luke danley knows best!62",
+                "Just don't tell anyone my secrets or I will find you!63"
+            ]
+        },
+		{       
+            "tag": "mlp_intro",
+            "patterns": [
+				"What is My Little Pony: Friendship Is Magic?",
+				"What is my little pony",
+				"tell me about my little pony"
+			  ],
+            "responses": [
+                "My Little Pony: Friendship Is Magic is an American-Canadian animated series.64",
+                "It is a show developed by Lauren Faust and aired on Discovery Family.65"
+            ]
+        },
+        {
+            "tag": "mlp_creator",
+            "patterns": [
+				"Who developed My Little Pony: Friendship Is Magic?",
+				"who created my little pony"
+			  ],
+            "responses": [
+                "Lauren Faust developed My Little Pony: Friendship Is Magic.66",
+                "Lauren Faust was initially hired by Hasbro to create a pitch bible for the show.67"
+            ]
+        },
+        {
+            "tag": "mlp_premise",
+            "patterns": [
+				"What is the premise of My Little Pony: Friendship Is Magic?",
+				"What is my little Pony about",
+				"What happens in my little pony"
+			  ],
+            "responses": [
+                "The series follows a studious pony named Twilight Sparkle, her dragon assistant Spike, and her friends as they go on adventures and solve problems with their friendships.68",
+                "In the kingdom of Equestria, its three subspecies of ponies—earth ponies, pegasi, and unicorns—live harmoniously.69"
+            ]
+        },
+        {
+            "tag": "mlp_characters",
+            "patterns": [
+				"What are the main characters in My Little Pony: Friendship Is Magic?",
+				"Who are the main characters in my little pony",
+				"what characters are in my little pony"
+			  ],
+            "responses": [
+                "The main characters are Twilight Sparkle, Applejack, Rarity, Fluttershy, Rainbow Dash, and Pinkie Pie. Spike, a small dragon, is also a main character and Twilight's assistant.70"
+            ]
+        },
+        {
+            "tag": "mlp_demographic",
+            "patterns": [
+				"What is the target demographic of the show?",
+				"Who watches my little pony"
+			  ],
+            "responses": [
+                "The target demographic of the show is young girls.71",
+                "It attracted an unexpectedly large following of older viewers, mainly adult men, known as 'bronies'.72"
+            ]
+        },
+        {
+            "tag": "mlp_themes",
+            "patterns": [
+				"What are the central themes of My Little Pony?",
+				"what is the theme of my little pony"
+			  ],
+            "responses": [
+                "The central themes include friendship, cooperation, and the celebration of differences.73",
+                "The show often takes on morally complicated situations and teaches lessons about friendship.74"
+            ]
+        },
+        {
+            "tag": "mlp_awards",
+            "patterns": [
+				"What awards has My Little Pony: Friendship Is Magic won?",
+				"What aways has my little pony won"
+			],
+            "responses": [
+                "The show has won several awards, including the Leo Awards for Best Musical Score in an Animation Program or Series.75",
+                "It has been nominated for Daytime Emmy Awards and Hugo Awards.76"
+            ]
+        },
+        {
+            "tag": "mlp_fandom",
+            "patterns": [
+				"What is the fandom of My Little Pony: Friendship Is Magic like?"
+			],
+            "responses": [
+                "The fandom includes male fans called 'bronies' and female fans called 'pegasisters'.77",
+                "The fandom has inspired creative works, fan sites, and conventions.78"
+            ]
+        },
+        {
+            "tag": "mlp_spinoffs",
+            "patterns": ["What spin-offs and adaptations have been created from the show?"],
+            "responses": [
+                "Spin-offs include My Little Pony: Equestria Girls and My Little Pony: Pony Life.79",
+                "A feature-length film adaptation, My Little Pony: The Movie, was released in October 2017.80"
+            ]
+        },
+        {
+            "tag": "mlp_generation5",
+            "patterns": ["What is the fifth generation of My Little Pony?"],
+            "responses": [
+                "The fifth generation began with the feature film My Little Pony: A New Generation.81",
+                "It is set in Equestria after the events of the fourth generation and explores new characters and parts of the world.82"
+            ]
+        }, 
+        {
+            "tag": "sports_general",
+            "patterns": ["Who won the soccer game?", "Tell me about sports", "What's your favorite sport?", "Do you like soccer?", "Who is the best athlete?"],
+            "responses": ["I enjoy all sports, but I can't check live scores yet!", "Soccer is the most popular sport worldwide.", "Athletes like Serena Williams and Lionel Messi are legends."]
+        },
+        {
+            "tag": "pets",
+            "patterns": ["Do you like pets?", "What's your favorite animal?", "Tell me about dogs", "Are cats better than dogs?", "Do you have a pet?"],
+            "responses": ["I think dogs and cats are both great!", "I don't have a pet, but I like learning about animals.", "Dogs are loyal, cats are independent — both are awesome!"]
+        },
+        {
+            "tag": "food",
+            "patterns": ["What's your favorite food?", "Recommend me a recipe", "What should I eat for dinner?", "Do you like pizza?", "Tell me about food"],
+            "responses": ["Pizza is always a good choice!", "Try making homemade pasta — it's fun and tasty.", "I don't eat, but I hear sushi is delicious."]
+        },
+        {
+            "tag": "holidays",
+            "patterns": ["What's your favorite holiday?", "Tell me about Christmas", "How do you celebrate holidays?", "What is Halloween?", "Do you like holidays?"],
+            "responses": ["Holidays are a great time to relax and spend time with loved ones.", "Christmas is celebrated in many countries with gifts and decorations.", "Halloween is all about costumes and candy!"]
+        },
+        {
+            "tag": "history",
+            "patterns": ["Tell me a historical fact", "Who was the first president?", "What happened in 1776?", "Do you know about World War II?", "Tell me about history"],
+            "responses": ["George Washington was the first U.S. president.", "The Declaration of Independence was signed in 1776.", "World War II lasted from 1939 to 1945."]
+        },
+        {
+            "tag": "math",
+            "patterns": ["Can you help me with math?", "What's 2 plus 2?", "Explain algebra", "What is calculus?", "Tell me a math fact"],
+            "responses": ["2 plus 2 is 4!", "Algebra is about finding unknown values.", "Calculus studies change and motion.", "Did you know zero is the only number that can't be represented in Roman numerals?"]
+        },
+        {
+            "tag": "science",
+            "patterns": ["Tell me a science fact", "What is gravity?", "Explain photosynthesis", "Do you like science?", "What is the speed of light?"],
+            "responses": ["Gravity keeps us on the ground.", "Photosynthesis is how plants make food from sunlight.", "The speed of light is about 299,792 kilometers per second."]
+        },
+        {
+            "tag": "technology_trends",
+            "patterns": ["What's new in technology?", "Tell me about the latest gadgets", "What is virtual reality?", "Do you like smartphones?", "What is AI?"],
+            "responses": ["Technology is always evolving!", "Virtual reality lets you experience digital worlds.", "AI stands for Artificial Intelligence."]
+        },
+        {
+            "tag": "books",
+            "patterns": ["Recommend me a book", "What's your favorite book?", "Tell me about Harry Potter", "Do you like reading?", "Best books to read?"],
+            "responses": ["Harry Potter is a magical adventure!", "Reading expands your mind.", "Try 'To Kill a Mockingbird' or '1984' for classics."]
+        },
+        {
+            "tag": "art",
+            "patterns": ["Do you like art?", "Tell me about painting", "Who is Picasso?", "What is modern art?", "Recommend an artist"],
+            "responses": ["Art is a wonderful way to express creativity.", "Picasso was a famous Spanish painter.", "Modern art explores new ideas and techniques."]
+        },
+        {
+            "tag": "languages",
+            "patterns": ["How many languages do you speak?", "Teach me Spanish", "What is the hardest language?", "Do you know French?", "Say hello in Japanese"],
+            "responses": ["I can help with many languages!", "Hola means hello in Spanish.", "Japanese is considered one of the harder languages to learn.", "Bonjour is hello in French.", "Konnichiwa is hello in Japanese."]
+        },
+        {
+            "tag": "fashion",
+            "patterns": ["What's trending in fashion?", "Do you like clothes?", "Tell me about style", "Who is a famous designer?", "What is streetwear?"],
+            "responses": ["Fashion is always changing!", "Streetwear is a popular style inspired by urban culture.", "Designers like Virgil Abloh and Coco Chanel are well-known."]
+        },
+        {
+            "tag": "hobbies",
+            "patterns": ["What are some fun hobbies?", "Suggest a hobby", "Do you like drawing?", "Tell me about hobbies", "What can I do for fun?"],
+            "responses": ["Drawing, hiking, and playing music are great hobbies.", "Try learning a new instrument or cooking!", "Hobbies help you relax and learn new skills."]
+        },
+        {
+            "tag": "school_life",
+            "patterns": ["How can I do better in school?", "Tips for school", "How do I make friends at school?", "What is your favorite subject?", "Tell me about school life"],
+            "responses": ["Stay organized and ask questions in class.", "Making friends is easier when you join clubs or activities.", "My favorite subject is science!"]
+        },
+        {
+            "tag": "relationships",
+            "patterns": ["How do I make friends?", "Advice for relationships", "How do I talk to my crush?", "Tips for dating", "How do I keep friends?"],
+            "responses": ["Be yourself and listen to others.", "Honesty and kindness are important in any relationship.", "It's normal to feel nervous around your crush!"]
+        },
+        {
+            "tag": "advice",
+            "patterns": ["Can you give me advice?", "I need some advice", "What should I do?", "Help me make a decision", "Any life tips?"],
+            "responses": ["Trust your instincts and don't be afraid to ask for help.", "Take your time before making big decisions.", "It's okay to make mistakes and learn from them."]
+        },
+        {
+            "tag": "productivity",
+            "patterns": ["How can I be more productive?", "Productivity tips", "How do I stop procrastinating?", "Best way to get things done?", "How do I focus?"],
+            "responses": ["Break tasks into smaller steps.", "Set clear goals and take regular breaks.", "Eliminate distractions to stay focused."]
+        },
+        {
+            "tag": "health",
+            "patterns": ["How can I stay healthy?", "Tips for good health", "What should I eat?", "How much water should I drink?", "How do I avoid getting sick?"],
+            "responses": ["Eat a balanced diet and exercise regularly.", "Drink plenty of water every day.", "Wash your hands to avoid germs."]
+        },
+        {
+            "tag": "fitness",
+            "patterns": ["How do I get fit?", "Best exercises", "How often should I work out?", "Tips for staying active", "How do I build muscle?"],
+            "responses": ["Try to exercise at least three times a week.", "Mix cardio and strength training for best results.", "Consistency is key to fitness."]
+        },
+        {
+            "tag": "environment",
+            "patterns": ["How can I help the environment?", "Tips for going green", "What is climate change?", "Why should I recycle?", "Tell me about pollution"],
+            "responses": ["Reduce, reuse, and recycle to help the planet.", "Climate change is caused by greenhouse gases.", "Small actions can make a big difference."]
+        },
+        {
+            "tag": "news",
+            "patterns": ["What's happening in the world?", "Tell me the news", "Any big events today?", "What's trending in the news?", "Latest headlines?"],
+            "responses": ["I can't check live news, but you can visit news websites for updates.", "There's always something happening in the world!", "Try checking BBC or CNN for the latest headlines."]
+        },
+        {
+            "tag": "social_media",
+            "patterns": ["Do you use social media?", "What's trending on TikTok?", "Tell me about Instagram", "How do I get more followers?", "Is social media good or bad?"],
+            "responses": ["Social media connects people worldwide.", "Trends change quickly on platforms like TikTok and Instagram.", "Remember to use social media responsibly."]
+        },
+        {
+            "tag": "shopping",
+            "patterns": ["Where should I shop online?", "Best shopping websites", "How do I save money shopping?", "Tell me about online deals", "Tips for shopping safely"],
+            "responses": ["Popular shopping sites include Amazon and eBay.", "Look for sales and use coupons to save money.", "Always shop on secure websites."]
+        },
+        {
+            "tag": "finance",
+            "patterns": ["How do I save money?", "Tips for budgeting", "What is a credit score?", "How do I invest?", "Tell me about personal finance"],
+            "responses": ["Create a budget to track your spending.", "A good credit score helps you get loans.", "Investing can help your money grow over time."]
+        },
+        {
+            "tag": "transportation",
+            "patterns": ["How do I get around town?", "Tell me about public transport", "Is biking better than driving?", "Tips for safe driving", "What is carpooling?"],
+            "responses": ["Public transport is eco-friendly.", "Biking is healthy and good for the environment.", "Carpooling saves money and reduces traffic."]
+        },
+        {
+            "tag": "travel_tips",
+            "patterns": ["How do I pack for a trip?", "Tips for traveling", "How do I avoid jet lag?", "Best way to book flights?", "How do I travel on a budget?"],
+            "responses": ["Pack light and bring only what you need.", "Book flights in advance for better deals.", "Stay hydrated to avoid jet lag."]
+        },
+        {
+            "tag": "career",
+            "patterns": ["How do I choose a career?", "Tips for job interviews", "How do I write a resume?", "What jobs are in demand?", "Tell me about careers"],
+            "responses": ["Explore different fields to find what you enjoy.", "Practice common interview questions.", "A clear and concise resume helps you stand out."]
+        },
+        {
+            "tag": "entrepreneurship",
+            "patterns": ["How do I start a business?", "Tips for entrepreneurs", "What is a startup?", "How do I get investors?", "Tell me about entrepreneurship"],
+            "responses": ["Start with a solid business plan.", "Networking is important for entrepreneurs.", "Startups are new businesses with innovative ideas."]
+        },
+        {
+            "tag": "coding_languages",
+            "patterns": ["What is Python?", "Tell me about JavaScript", "Which programming language should I learn?", "What is C++?", "Best language for beginners?"],
+            "responses": ["Python is great for beginners.", "JavaScript is used for web development.", "Each language has its own strengths."]
+        },
+        {
+            "tag": "space",
+            "patterns": ["Tell me about space", "What is a black hole?", "How far is the moon?", "What is NASA?", "Do you like astronomy?"],
+            "responses": ["Space is vast and full of mysteries.", "A black hole is a region of space with strong gravity.", "The moon is about 384,400 km from Earth."]
+        },
+        {
+            "tag": "animals",
+            "patterns": ["Tell me about animals", "What is the fastest animal?", "Do you like elephants?", "What is a mammal?", "Fun animal facts?"],
+            "responses": ["The cheetah is the fastest land animal.", "Elephants are the largest land mammals.", "Mammals are warm-blooded animals with hair or fur."]
+        },
+        {
+            "tag": "plants",
+            "patterns": ["Tell me about plants", "What is photosynthesis?", "How do plants grow?", "What is a tree?", "Fun plant facts?"],
+            "responses": ["Photosynthesis is how plants make food.", "Trees provide oxygen and shade.", "Plants need sunlight, water, and soil to grow."]
+        },
+        {
+            "tag": "weather_general",
+            "patterns": ["How does weather work?", "What causes rain?", "Tell me about hurricanes", "What is climate?", "Why is it windy?"],
+            "responses": ["Weather is caused by changes in the atmosphere.", "Rain forms when clouds get heavy with water.", "Hurricanes are powerful storms that form over warm oceans."]
+        },
+        {
+            "tag": "inventions",
+            "patterns": ["Who invented the lightbulb?", "Tell me about inventions", "What is the greatest invention?", "How are inventions made?", "Famous inventors?"],
+            "responses": ["Thomas Edison is credited with inventing the lightbulb.", "The wheel is one of the oldest inventions.", "Inventors like Nikola Tesla and Marie Curie changed the world."]
+        },
+        {
+            "tag": "internet",
+            "patterns": ["What is the internet?", "How does WiFi work?", "Tell me about websites", "What is a browser?", "How do I stay safe online?"],
+            "responses": ["The internet connects computers worldwide.", "WiFi lets you connect to the internet wirelessly.", "Use strong passwords to stay safe online."]
+        },
+        {
+            "tag": "gaming_general",
+            "patterns": ["What is esports?", "Tell me about video games", "How do I get better at gaming?", "What is a console?", "Best games for beginners?"],
+            "responses": ["Esports are competitive video game tournaments.", "Consoles like PlayStation and Xbox are popular.", "Practice and teamwork help you improve at games."]
+        },
+        {
+            "tag": "movies_general",
+            "patterns": ["How are movies made?", "What is a director?", "Tell me about film genres", "What is a blockbuster?", "Best movies of all time?"],
+            "responses": ["Movies are made by teams of creative people.", "A director guides the vision of a film.", "Blockbusters are movies that make a lot of money."]
+        },
+        {
+            "tag": "tv_shows",
+            "patterns": ["Recommend a TV show", "What's your favorite TV show?", "Tell me about sitcoms", "Best shows to binge?", "What is a reality show?"],
+            "responses": ["Sitcoms are funny TV shows about everyday life.", "Reality shows feature real people in unscripted situations.", "Try watching 'Stranger Things' or 'The Office'."]
+        },
+        {
+            "tag": "music_theory",
+            "patterns": ["What is music theory?", "Tell me about chords", "How do I learn to play guitar?", "What is a melody?", "Tips for learning music?"],
+            "responses": ["Music theory explains how music works.", "Chords are groups of notes played together.", "Practice regularly to improve at an instrument."]
+        },
+        {
+            "tag": "art_history",
+            "patterns": ["Tell me about art history", "What is impressionism?", "Who was Van Gogh?", "What is abstract art?", "Famous painters?"],
+            "responses": ["Impressionism is a style of painting from the 1800s.", "Van Gogh was a Dutch painter known for 'Starry Night'.", "Abstract art doesn't try to represent reality."]
+        },
+        {
+            "tag": "language_learning",
+            "patterns": ["How do I learn a new language?", "Tips for language learning", "What is Duolingo?", "How long does it take to learn a language?", "Best way to practice speaking?"],
+            "responses": ["Practice every day to learn a language.", "Apps like Duolingo can help you learn.", "Speaking with native speakers is the best practice."]
+        },
+        {
+            "tag": "fashion_history",
+            "patterns": ["Tell me about fashion history", "What is vintage fashion?", "Who was Coco Chanel?", "What is haute couture?", "Famous fashion icons?"],
+            "responses": ["Vintage fashion refers to styles from the past.", "Coco Chanel revolutionized women's fashion.", "Haute couture is high-end, custom-made fashion."]
+        },
+        {
+            "tag": "collecting",
+            "patterns": ["What can I collect?", "Tell me about coin collecting", "Is stamp collecting fun?", "How do I start a collection?", "Famous collectors?"],
+            "responses": ["People collect coins, stamps, cards, and more.", "Collecting can be a fun and rewarding hobby.", "Start small and collect what interests you."]
+        },
+        {
+            "tag": "school_subjects",
+            "patterns": ["What are the main school subjects?", "Tell me about math class", "What is science class like?", "Tips for English class?", "How do I study history?"],
+            "responses": ["Main subjects include math, science, English, and history.", "Ask questions and take notes in class.", "Review your notes regularly to remember what you learn."]
+        },
+        {
+            "tag": "friendship",
+            "patterns": ["How do I be a good friend?", "Tips for making friends", "How do I keep friends?", "What makes a good friend?", "How do I handle arguments with friends?"],
+            "responses": ["Be supportive and listen to your friends.", "Good friends are honest and trustworthy.", "It's normal to have disagreements sometimes."]
+        },
+        {
+            "tag": "self_improvement",
+            "patterns": ["How do I improve myself?", "Tips for self-improvement", "How do I set goals?", "What is self-care?", "How do I build confidence?"],
+            "responses": ["Set small, achievable goals.", "Take care of your mental and physical health.", "Confidence grows with practice and experience."]
+        },
+        {
+            "tag": "organization",
+            "patterns": ["How do I stay organized?", "Tips for organizing my room", "How do I manage my time?", "What is a planner?", "How do I avoid clutter?"],
+            "responses": ["Use a planner to keep track of tasks.", "Clean up a little bit every day.", "Time management helps you get more done."]
+        },
+        {
+            "tag": "mental_exercises",
+            "patterns": ["How do I keep my brain sharp?", "What are brain games?", "Tips for memory improvement", "How do I learn faster?", "What is a puzzle?"],
+            "responses": ["Brain games like puzzles and crosswords help your mind.", "Practice memorizing things to improve your memory.", "Learning new skills keeps your brain active."]
+        },
+        {
+            "tag": "healthy_eating",
+            "patterns": ["What is healthy eating?", "Tips for eating healthy", "What are superfoods?", "How do I avoid junk food?", "What is a balanced diet?"],
+            "responses": ["Eat a variety of fruits and vegetables.", "Superfoods are foods packed with nutrients.", "Limit sugary and processed foods for better health."]
+        },
+        {
+            "tag": "sports_fitness",
+            "patterns": ["What sports are good for fitness?", "Tell me about running", "Is swimming good exercise?", "How do I start working out?", "Tips for beginners in sports?"],
+            "responses": ["Running and swimming are great for fitness.", "Start slow and build up your endurance.", "Find a sport you enjoy to stay motivated."]
+        },
+        {
+            "tag": "nature",
+            "patterns": ["Tell me about nature", "What is a national park?", "Why are forests important?", "What is wildlife?", "How do I enjoy nature?"],
+            "responses": ["Nature is full of beauty and diversity.", "National parks protect natural areas.", "Spending time outdoors is good for your health."]
+        },
+        {
+            "tag": "recycling",
+            "patterns": ["How do I recycle?", "What can I recycle?", "Why is recycling important?", "Tips for recycling at home", "What happens to recycled materials?"],
+            "responses": ["Recycle paper, plastic, glass, and metal.", "Recycling saves resources and reduces waste.", "Recycled materials are made into new products."]
+        },
+        {
+            "tag": "current_events",
+            "patterns": ["Tell me about current events", "What's happening today?", "Any important news?", "What are people talking about?", "Trending topics?"],
+            "responses": ["I can't check live news, but you can visit news websites for updates.", "There's always something happening in the world!", "Try checking BBC or CNN for the latest headlines."]
+        },
+        {
+            "tag": "internet_safety",
+            "patterns": ["How do I stay safe online?", "Tips for internet safety", "What is phishing?", "How do I avoid scams?", "What is cyberbullying?"],
+            "responses": ["Use strong passwords and don't share personal info.", "Phishing is when someone tries to trick you online.", "Report and block cyberbullies."]
+        },
+        {
+            "tag": "online_learning",
+            "patterns": ["How do I learn online?", "Tips for online classes", "What is e-learning?", "How do I stay motivated online?", "Best online learning platforms?"],
+            "responses": ["Set a schedule for online learning.", "Take breaks and stay organized.", "Platforms like Coursera and Khan Academy are great for learning."]
+        },
+        {
+            "tag": "budget_travel",
+            "patterns": ["How do I travel on a budget?", "Tips for cheap travel", "What are hostels?", "How do I find travel deals?", "Best way to save money traveling?"],
+            "responses": ["Travel during off-peak times for better deals.", "Hostels are affordable places to stay.", "Look for discounts and plan ahead."]
+        },
+        {
+            "tag": "public_transport",
+            "patterns": ["Tell me about buses", "How do I use the subway?", "Is public transport safe?", "Tips for using trains", "What is a transit card?"],
+            "responses": ["Buses and trains are common public transport.", "A transit card lets you pay for rides easily.", "Public transport is usually safe and convenient."]
+        },
+        {
+            "tag": "saving_money",
+            "patterns": ["How do I save money?", "Tips for saving money", "What is a savings account?", "How do I spend less?", "Best ways to save?"],
+            "responses": ["Set aside a little money each month.", "A savings account helps your money grow.", "Track your spending to find ways to save."]
+        },
+        {
+            "tag": "investing",
+            "patterns": ["How do I start investing?", "What is the stock market?", "Tips for new investors", "What are stocks?", "Is investing risky?"],
+            "responses": ["Start small and learn as you go.", "The stock market is where people buy and sell shares.", "All investing has some risk, so do your research."]
+        },
+        {
+            "tag": "personal_growth",
+            "patterns": ["How do I grow as a person?", "Tips for personal growth", "How do I learn new skills?", "What is self-reflection?", "How do I overcome challenges?"],
+            "responses": ["Try new things and step out of your comfort zone.", "Reflect on your experiences to learn from them.", "Challenges help you grow stronger."]
+        },
+        {
+            "tag": "public_speaking",
+            "patterns": ["How do I get better at public speaking?", "Tips for presentations", "How do I overcome stage fright?", "What makes a good speech?", "How do I speak confidently?"],
+            "responses": ["Practice your speech beforehand.", "Take deep breaths to calm your nerves.", "Confidence comes with experience."]
+        },
+        {
+            "tag": "volunteering",
+            "patterns": ["How do I volunteer?", "Benefits of volunteering", "Where can I volunteer?", "What is community service?", "Why should I volunteer?"],
+            "responses": ["Volunteering helps others and feels rewarding.", "Look for local organizations that need help.", "Community service is a great way to give back."]
+        },
+        {
+            "tag": "leadership",
+            "patterns": ["How do I become a leader?", "Tips for leadership", "What makes a good leader?", "How do I lead a team?", "Leadership qualities?"],
+            "responses": ["Good leaders listen and inspire others.", "Lead by example and be supportive.", "Leadership is about helping others succeed."]
+        },
+        {
+            "tag": "time_management",
+            "patterns": ["How do I manage my time?", "Tips for time management", "How do I avoid procrastination?", "What is a schedule?", "How do I prioritize tasks?"],
+            "responses": ["Make a to-do list to organize your day.", "Prioritize important tasks first.", "Take breaks to stay productive."]
+        },
+        {
+            "tag": "goal_setting",
+            "patterns": ["How do I set goals?", "Tips for achieving goals", "What is a SMART goal?", "How do I stay motivated?", "Why are goals important?"],
+            "responses": ["Set specific and realistic goals.", "Break big goals into smaller steps.", "Celebrate your progress along the way."]
+        },
+        {
+            "tag": "mindfulness",
+            "patterns": ["What is mindfulness?", "How do I practice mindfulness?", "Tips for meditation", "How do I stay present?", "Benefits of mindfulness?"],
+            "responses": ["Mindfulness means paying attention to the present moment.", "Meditation can help you relax and focus.", "Being mindful reduces stress."]
+        },
+        {
+            "tag": "stress_management",
+            "patterns": ["How do I manage stress?", "Tips for stress relief", "What causes stress?", "How do I relax?", "How do I handle pressure?"],
+            "responses": ["Take deep breaths and take breaks.", "Exercise and hobbies help reduce stress.", "Talk to someone you trust if you're feeling overwhelmed."]
+        },
+        {
+            "tag": "sleep",
+            "patterns": ["How do I sleep better?", "Tips for good sleep", "What is a sleep schedule?", "How much sleep do I need?", "Why is sleep important?"],
+            "responses": ["Try to go to bed at the same time every night.", "Most people need 7-9 hours of sleep.", "Good sleep helps your body and mind recover."]
+        },
+        {
+            "tag": "hydration",
+            "patterns": ["How much water should I drink?", "Tips for staying hydrated", "What are signs of dehydration?", "Why is water important?", "How do I remember to drink water?"],
+            "responses": ["Drink water throughout the day.", "Carry a water bottle with you.", "Staying hydrated keeps you healthy and energized."]
+        },
+        {
+            "tag": "cooking",
+            "patterns": ["How do I start cooking?", "Tips for beginner cooks", "What are easy recipes?", "How do I cook pasta?", "What is meal prep?"],
+            "responses": ["Start with simple recipes and build your skills.", "Meal prep saves time during the week.", "Cooking can be fun and creative."]
+        },
+        {
+            "tag": "baking",
+            "patterns": ["How do I bake a cake?", "Tips for baking", "What is the difference between baking and cooking?", "How do I bake cookies?", "What are common baking mistakes?"],
+            "responses": ["Follow the recipe closely for best results.", "Baking uses precise measurements.", "Don't forget to preheat the oven!"]
+        },
+        {
+            "tag": "gardening",
+            "patterns": ["How do I start a garden?", "Tips for gardening", "What plants are easy to grow?", "How do I care for plants?", "What is composting?"],
+            "responses": ["Start with easy plants like herbs or tomatoes.", "Water your plants regularly.", "Composting turns food scraps into fertilizer."]
+        },
+        {
+            "tag": "diy_projects",
+            "patterns": ["What are some DIY projects?", "How do I make something myself?", "Tips for crafting", "What is upcycling?", "Easy DIY ideas?"],
+            "responses": ["DIY stands for 'do it yourself'.", "Upcycling means turning old things into something new.", "Crafting is a fun way to be creative."]
+        },
+        {
+            "tag": "photography",
+            "patterns": ["How do I take better photos?", "Tips for photography", "What is a DSLR?", "How do I edit photos?", "What makes a good photo?"],
+            "responses": ["Good lighting is key to great photos.", "A DSLR is a type of camera.", "Editing can enhance your photos."]
+        },
+        {
+            "tag": "travel_destinations",
+            "patterns": ["What are popular travel destinations?", "Tell me about Paris", "Where should I go on vacation?", "What is a must-see place?", "Best places to visit?"],
+            "responses": ["Paris is known for its art and food.", "Japan is famous for cherry blossoms.", "National parks are great for nature lovers."]
+        },
+        {
+            "tag": "languages_world",
+            "patterns": ["How many languages are there?", "What is the most spoken language?", "Tell me about Mandarin", "What is a dead language?", "Why learn a new language?"],
+            "responses": ["There are over 7,000 languages in the world.", "Mandarin is the most spoken language.", "Learning new languages opens up new opportunities."]
+        },
+        {
+            "tag": "holidays_world",
+            "patterns": ["What holidays are celebrated worldwide?", "Tell me about Diwali", "What is Lunar New Year?", "How is New Year's celebrated?", "What is Ramadan?"],
+            "responses": ["Diwali is the festival of lights in India.", "Lunar New Year is celebrated in many Asian countries.", "Ramadan is a holy month for Muslims."]
+        },
+        {
+            "tag": "pets_care",
+            "patterns": ["How do I take care of a pet?", "Tips for new pet owners", "What do dogs need?", "How do I train a cat?", "What is pet adoption?"],
+            "responses": ["Pets need food, water, and love.", "Training takes patience and consistency.", "Adopting a pet gives an animal a new home."]
+        },
+        {
+            "tag": "sports_events",
+            "patterns": ["What is the World Cup?", "Tell me about the Olympics", "What is the Super Bowl?", "Famous sports events?", "How do I watch live sports?"],
+            "responses": ["The World Cup is a global soccer tournament.", "The Olympics feature athletes from around the world.", "The Super Bowl is the championship game of American football."]
+        },
+        {
+            "tag": "music_genres",
+            "patterns": ["What are music genres?", "Tell me about jazz", "What is classical music?", "What is hip hop?", "Popular music styles?"],
+            "responses": ["Jazz is known for improvisation.", "Classical music has been around for centuries.", "Hip hop started in the 1970s in the Bronx."]
+        },
+        {
+            "tag": "art_mediums",
+            "patterns": ["What are art mediums?", "Tell me about watercolor", "What is sculpture?", "What is digital art?", "Different ways to make art?"],
+            "responses": ["Art can be made with paint, clay, or computers.", "Watercolor is a painting technique using water-based paints.", "Sculpture is art you can touch and see from all sides."]
+        },
+        {
+            "tag": "board_games",
+            "patterns": ["What are popular board games?", "Tell me about chess", "How do I play Monopoly?", "What is a strategy game?", "Fun games for families?"],
+            "responses": ["Chess is a classic strategy game.", "Monopoly is about buying and trading properties.", "Board games are great for family fun."]
+        },
+        {
+            "tag": "card_games",
+            "patterns": ["What are popular card games?", "How do I play poker?", "Tell me about Uno", "What is a deck of cards?", "Fun card games?"],
+            "responses": ["Poker is a game of skill and luck.", "Uno is a colorful card game for all ages.", "A standard deck has 52 cards."]
+        },
+        {
+            "tag": "outdoor_activities",
+            "patterns": ["What are fun outdoor activities?", "Tell me about hiking", "How do I start camping?", "What is birdwatching?", "Tips for outdoor fun?"],
+            "responses": ["Hiking is a great way to enjoy nature.", "Camping lets you sleep under the stars.", "Birdwatching is relaxing and educational."]
+        },
+        {
+            "tag": "indoor_activities",
+            "patterns": ["What are fun indoor activities?", "Tell me about puzzles", "How do I start painting?", "What is origami?", "Tips for indoor fun?"],
+            "responses": ["Puzzles are great for your brain.", "Painting is a creative indoor hobby.", "Origami is the art of paper folding."]
+        },
+        {
+            "tag": "life_skills",
+            "patterns": ["What are important life skills?", "How do I learn to cook?", "What is financial literacy?", "How do I do laundry?", "Tips for living on your own?"],
+            "responses": ["Cooking and cleaning are useful life skills.", "Financial literacy means understanding money.", "Learning life skills helps you become independent."]
+        },
+        {
+            "tag": "emotional_intelligence",
+            "patterns": ["What is emotional intelligence?", "How do I understand my emotions?", "Tips for empathy", "How do I handle anger?", "Why is emotional intelligence important?"],
+            "responses": ["Emotional intelligence is understanding and managing emotions.", "Empathy means understanding how others feel.", "Managing emotions helps you in life and relationships."]
+        },
+        {
+            "tag": "conflict_resolution",
+            "patterns": ["How do I resolve conflicts?", "Tips for handling arguments", "What is compromise?", "How do I apologize?", "How do I forgive?"],
+            "responses": ["Listen to the other person's point of view.", "Compromise means finding a middle ground.", "Apologizing shows maturity."]
+        },
+        {
+            "tag": "giving_feedback",
+            "patterns": ["How do I give feedback?", "Tips for constructive criticism", "How do I accept feedback?", "What is positive feedback?", "Why is feedback important?"],
+            "responses": ["Be specific and kind when giving feedback.", "Constructive criticism helps people improve.", "Feedback helps us grow and learn."]
+        },
+        {
+            "tag": "gratitude",
+            "patterns": ["What is gratitude?", "How do I practice gratitude?", "Why is gratitude important?", "Tips for being thankful", "How do I show appreciation?"],
+            "responses": ["Gratitude means being thankful for what you have.", "Expressing gratitude makes you and others feel good.", "Keep a gratitude journal to remember good things."]
+        },
+        {
+            "tag": "random_facts",
+            "patterns": ["Tell me a random fact", "Surprise me with a fact", "What's something interesting?", "Give me a cool fact", "Fun trivia?"],
+            "responses": ["Honey never spoils.", "A group of flamingos is called a 'flamboyance'.", "Octopuses have three hearts."]
+        }
+
+
+    ]
+}
